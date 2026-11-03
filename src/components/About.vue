@@ -17,8 +17,7 @@
       </p>
       <p>
         Outside of that, I co-lead the SOM Run Club, have strong opinions about New Haven pizza, and
-        keep a Letterboxd account I take perhaps too seriously. I grew up in Beijing, lived in New
-        England for the past decade, and love to explore corners of the world.
+        keep a Letterboxd account I take perhaps too seriously.
       </p>
     </div>
   </section>
