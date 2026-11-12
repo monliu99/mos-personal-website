@@ -15,17 +15,13 @@
     "homepage": null,
     "pushed": "2026-05"
   },
-  "mgt656-final-project": {
-    "homepage": null,
-    "pushed": "2026-11"
-  },
   "mos-library": {
     "homepage": "https://mos-library.vercel.app",
     "pushed": "2026-04"
   },
   "mos-personal-website": {
     "homepage": "https://moliu.vercel.app/",
-    "pushed": "2026-10"
+    "pushed": "2026-11"
   },
   "nyc311-analysis": {
     "homepage": "https://monliu99.github.io/nyc311-analysis/",
@@ -33,11 +29,15 @@
   },
   "parity-app": {
     "homepage": "https://withparity.vercel.app",
-    "pushed": "2026-10"
+    "pushed": "2026-11"
   },
   "soup-tacky-website": {
     "homepage": null,
     "pushed": "2026-09"
+  },
+  "wedding-planner": {
+    "homepage": null,
+    "pushed": "2026-11"
   },
   "yale-canvas-sync": {
     "homepage": null,
