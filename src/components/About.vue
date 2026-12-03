@@ -3,9 +3,9 @@
     <h2 class="section-title">About Me</h2>
     <div class="about-text">
       <p>
-        I'm building toward product and operations roles at AI companies, with a particular interest
-        in evals and red teaming, where I'd like to help build and run the programs that test how
-        models hold up. My background spans engineering design, strategic deployment, and
+        I'm building toward deployment, product, and strategy roles at companies putting AI to work,
+        with a particular interest in evals, where I'd like to help build and run the programs that
+        test how models hold up. My background spans engineering design, strategic deployment, and
         go-to-market — an engineering degree from Brown, McKinsey in New York, and a TechnoServe
         fellowship in Nairobi — and this fall I've been building the technical side through a
         research project on adversarial transfer attacks. The projects below are a mix of products I
