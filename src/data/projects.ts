@@ -52,6 +52,17 @@ export const projects: Project[] = [
     category: 'ai',
   },
   {
+    slug: 'i-do-list',
+    name: 'I Do List',
+    description:
+      "Couples planning a wedding without a professional planner have to keep a checklist, a budget and a guest list in sync on their own. I Do List is an AI wedding planner I'm building with a team of five for MGT 656. A couple fills out a short intake form, and an AI agent drafts a dated checklist and a budget split that they can review, approve and apply. Guests RSVP through a private link for their household, with meal choices and live counts. I drafted the original proposal, built the wedding intake and the planning agent, and set up CI and automatic staging deploys.",
+    liveUrl: 'https://wedding-planner-jljq.onrender.com',
+    liveLabel: 'View App',
+    badge: 'WIP',
+    tech: 'Django and Python for the app, Claude Haiku through OpenRouter for the planning agent, Postgres on Neon for the database, Render for hosting, GitHub Actions for CI.',
+    category: 'ai',
+  },
+  {
     slug: 'ensemble-transfer-attacks',
     name: 'Ensemble Transfer Attacks',
     description:
@@ -72,6 +83,15 @@ export const projects: Project[] = [
     category: 'research',
   },
   {
+    slug: 'federated-learning',
+    name: 'Federated Learning',
+    description:
+      "Federated learning lets several parties train one model without sharing their data, but it only holds up if the protocol survives machines dropping out and updates that can't be trusted. For a homework in Yale's Trustworthy Deep Learning course, I first implemented federated averaging (FedAvg) on MNIST in simulation. I then built the real version, a server and client protocol that runs across separate machines. Each member trains on a private data shard and sends only signed model updates, and the server aggregates each round under a deadline and a quorum. The group run across machines and the write-up come next, in December 2026.",
+    badge: 'WIP',
+    tech: "Python and PyTorch for training, signed HTTP updates between the clients and the server, Slurm jobs on Yale's Bouchet cluster for the clients.",
+    category: 'research',
+  },
+  {
     slug: 'daily-brew-2-0',
     name: 'Daily Brew 2.0',
     description:
@@ -87,6 +107,15 @@ export const projects: Project[] = [
       "The way we store books — by title and author — doesn't match how we remember them: by a line, a feeling, a half-remembered argument. Standard search assumes you know what you're looking for. Mo's Library is a personal search engine built around how memory actually works — fast, forgiving of typos, and useful when all you have is a fragment instead of a title.",
     repo: 'mos-library',
     tech: 'Meilisearch for typo-tolerant full-text search, InstantSearch for the search UI, JavaScript for the logic, Vercel for hosting.',
+    category: 'personal',
+  },
+  {
+    slug: 'pixel-quest',
+    name: 'Pixel Quest',
+    description:
+      "A pixel-art browser game I'm building as a gift for my partner, in the style of a handheld adventure RPG but with our own art, characters and town. It opens with a gift package on a city street at night, then a small companion appears and the player explores a town where each building holds a different activity. I built the game engine (movement, dialog boxes and saved progress) and made it work with touch controls on phones as well as with a keyboard. The game sits behind a password, with a small backend that handles sign-in.",
+    badge: 'WIP',
+    tech: 'TypeScript and Vite for the game, Vercel Functions and Neon Postgres for the password gate, Vitest for the tests.',
     category: 'personal',
   },
 ]
