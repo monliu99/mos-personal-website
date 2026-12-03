@@ -111,6 +111,7 @@ onUnmounted(() => {
           >
             {{ tab }}
           </button>
+          <a class="tab" href="/mo-liu-resume.pdf" target="_blank" rel="noopener">Resume</a>
         </nav>
       </div>
     </header>
@@ -202,6 +203,7 @@ onUnmounted(() => {
   font-size: 0.85rem;
   font-family: inherit;
   font-weight: 400;
+  text-decoration: none;
   transition:
     color var(--transition-fast),
     border-color var(--transition-fast);
